@@ -1,0 +1,49 @@
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="navbar-brand">
+      <a routerLink="/dashboard" class="brand-link">
+        <span class="brand-icon">🛡️</span>
+        <span class="brand-text">Threat Analyzer</span>
+      </a>
+    </div>
+
+    <div class="navbar-menu">
+      <a routerLink="/dashboard" routerLinkActive="active" class="nav-link">
+        <span class="nav-icon">📊</span>
+        Dashboard
+      </a>
+      <a routerLink="/reports" routerLinkActive="active" class="nav-link">
+        <span class="nav-icon">📄</span>
+        Reports
+      </a>
+      <a routerLink="/mitigations" routerLinkActive="active" class="nav-link">
+        <span class="nav-icon">🛡️</span>
+        Mitigations
+      </a>
+      <a routerLink="/tasks" routerLinkActive="active" class="nav-link">
+        <span class="nav-icon">✅</span>
+        Tasks
+      </a>
+      <a routerLink="/analyze" routerLinkActive="active" class="nav-link">
+        <span class="nav-icon">✅</span>
+        Analyze
+      </a>
+    </div>
+
+    <div class="navbar-user" *ngIf="currentUser$ | async as user">
+      <button class="notification-btn">
+        <span>🔔</span>
+      </button>
+      <div class="user-info">
+        <div class="user-avatar">{{ user.username.charAt(0).toUpperCase() }}</div>
+        <div class="user-details">
+          <div class="user-name">{{ user.username }}</div>
+          <div class="user-role">{{ user.role }}</div>
+        </div>
+      </div>
+      <button class="btn-logout" (click)="logout()">
+        <span>🚪</span> Logout
+      </button>
+    </div>
+  </div>
+</nav>

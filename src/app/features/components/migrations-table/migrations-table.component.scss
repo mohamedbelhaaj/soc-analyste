@@ -1,0 +1,30 @@
+/* Même SCSS que reports/tasks */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+:root{--primary-red:#dc2626;--primary-red-dark:#991b1b;--header-red:#c41e3a;--dark-bg-1:#111827;--dark-bg-2:#1f2937;--dark-bg-3:#374151;--border-color:#4b5563;--text-light:#f9fafb;--text-secondary:#9ca3af;--color-success:#22c55e;--color-failed:#ef4444;--color-pending:#f59e0b;--shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -1px rgba(0,0,0,.06);--border-radius:.75rem;}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background-color: var(--dark-bg-1); color: var(--text-light); line-height: 1.6; }
+.header-nav { background-color: var(--header-red); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--primary-red-dark); }
+.logo { font-family: 'Orbitron', monospace; font-size: 1.75rem; font-weight: 900; color: var(--text-light); text-decoration: none; }
+.nav-links { display: flex; gap: 1.5rem; }
+.nav-links a { color: var(--text-light); text-decoration: none; font-weight: 600; font-size: 1rem; opacity: 0.9; transition: opacity 0.3s ease; }
+.nav-links a.active, .nav-links a:hover { opacity: 1; text-decoration: underline; }
+.user-menu { color: var(--text-light); font-weight: 600; }
+.container { max-width: 1600px; margin: 2rem auto; padding: 0 2rem; }
+.card { background-color: var(--dark-bg-2); border-radius: var(--border-radius); box-shadow: var(--shadow); overflow: hidden; margin-bottom: 2rem; }
+.card-header { padding: 1rem 1.5rem; border-bottom: 1px solid var(--border-color); }
+.card-header h3 { font-family: 'Orbitron', monospace; font-size: 1.25rem; font-weight: 700; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 1rem 1.5rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+.table thead th { background-color: var(--header-red); color: var(--text-light); font-size: 0.875rem; font-weight: 700; text-transform: uppercase; }
+.table tbody tr:last-child td { border-bottom: none; }
+.table tbody tr:hover { background-color: var(--dark-bg-3); }
+.table td { color: var(--text-secondary); }
+.table td.indicator { color: var(--text-light); font-weight: 500; }
+.badge { padding: 0.25rem 0.75rem; border-radius: 99px; font-weight: 600; font-size: 0.875rem; text-transform: uppercase; }
+.badge-pending { background-color: var(--color-pending); color: #fff; }
+.badge-in_progress { background-color: #3b82f6; color: #fff; }
+.badge-completed { background-color: var(--color-success); color: #fff; }
+.badge-failed { background-color: var(--color-failed); color: #fff; }
+.btn-exec { background-color: var(--primary-red); color: #fff; border: none; padding: 0.4rem 0.8rem; border-radius: 0.4rem; cursor: pointer; font-weight: 600; }
+.btn-exec:hover { background-color: var(--primary-red-dark); }
+.empty-message { text-align: center; padding: 2rem; color: var(--text-secondary); }
